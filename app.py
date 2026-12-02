@@ -82,6 +82,15 @@ if st.query_params.get("eval") == "1":
         rows, summary = evaluate()
     st.json(summary)
     st.dataframe(rows, use_container_width=True)
+    st.markdown("#### Every answer, in full")
+    for r in rows:
+        flags = [k for k in ("route_ok", "answer_correct", "faithfulness", "citation_accuracy", "format_ok")
+                 if r.get(k) == 0]
+        status = "⚠️ " + ", ".join(flags) if flags else "✅"
+        st.markdown(f"**{r['id']}** {status} — _{html.escape(r['question'])}_  \n"
+                    f"→ [{r['kind']}] {html.escape(r['answer'])}  \n"
+                    f"<small>cited: {r['citation'] or '—'} · llm: {r['llm_model'] or 'off'} · "
+                    f"fallback: {r['fallback'] or '—'}</small>", unsafe_allow_html=True)
     import csv
     import io
 
