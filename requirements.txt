@@ -1,0 +1,8 @@
+streamlit>=1.40
+chromadb>=0.5,<2
+numpy
+requests
+beautifulsoup4
+pypdf
+matplotlib
+pysqlite3-binary; platform_system == "Linux"

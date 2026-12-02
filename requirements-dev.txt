@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+python-dotenv
+# optional: run the same MiniLM model through sentence-transformers (FUNDFACTS_EMBEDDER=st)
+# sentence-transformers>=3.0

@@ -1,0 +1,98 @@
+PROBLEM STATEMENT — Milestone 4 (NextLeap PM Fellowship)
+Author: Rutuja Shirke
+Product chosen: Groww (https://groww.in) — this product carries forward into Milestone 5
+Fund house (AMC): HDFC Mutual Fund
+Schemes in scope: HDFC Large Cap Fund, HDFC Flexi Cap Fund, HDFC ELSS Tax Saver, HDFC Mid Cap Fund (Direct Plan – Growth)
+
+------------------------------------------------------------
+1. The problem
+------------------------------------------------------------
+People who invest through Groww keep asking the same narrow questions about a
+fund before they put money in: What does it cost every year? Is there a
+penalty if I withdraw early? What is the smallest SIP I can start? How long is
+my money locked in an ELSS? How risky is it, and what index is it measured
+against? Where do I get my capital-gains statement at tax time?
+
+The answers already exist in official documents (the HDFC scheme pages, the
+Key Information Memorandum, the Scheme Information Document, monthly
+factsheets, and AMFI/SEBI investor material), but they are spread across long
+PDFs and pages. Users either give up or trust random blogs. Support and
+content teams answer the same questions again and again by hand.
+
+------------------------------------------------------------
+2. What I am building
+------------------------------------------------------------
+A compact chat assistant, live on the web, that replies only to factual
+questions about the four HDFC schemes above, using only official public sources, and always shows
+where the answer came from. It never tells anyone what to buy or sell.
+
+------------------------------------------------------------
+3. Users
+------------------------------------------------------------
+- Retail investors on Groww comparing or checking schemes.
+- Support / content teams who need a quick, citable reference answer.
+
+------------------------------------------------------------
+4. Corpus rules
+------------------------------------------------------------
+- One AMC (HDFC Mutual Fund), four schemes.
+- 15–25 public pages in total, taken only from: the HDFC Mutual Fund website
+  and its documents (scheme pages, KIM, SID, factsheets, investor guides),
+  AMFI, SEBI, and the Groww scheme pages for the chosen product.
+- Only the listed URLs are fetched. Links inside those pages are not followed.
+- No third-party blogs, forums or screenshots of any app back-end.
+
+------------------------------------------------------------
+5. What the assistant must do
+------------------------------------------------------------
+- Answer factual questions such as: expense ratio, exit load, minimum SIP /
+  lump sum, ELSS lock-in, riskometer level, benchmark index, fund manager,
+  and how to download account / capital-gains statements.
+- Give exactly one clear source link with every answer.
+- Keep every answer to 3 sentences or fewer.
+- End every answer with: "Last updated from sources: <date>".
+- Politely refuse opinion / portfolio questions ("Should I buy?", "Which is
+  better?", "Will it give 15%?") with a facts-only message and one relevant
+  educational link.
+- Never calculate, compare or predict returns; point to the official
+  factsheet instead.
+- Never accept or store personal data — PAN, Aadhaar, bank / folio numbers,
+  OTPs, mobile numbers or email IDs are blocked on arrival.
+- If the answer is not in the sources, say so honestly and link the closest
+  official page. Never guess.
+
+------------------------------------------------------------
+6. Interface
+------------------------------------------------------------
+A simple chat screen: a welcome line, three clickable example questions, the
+question box at the bottom with answers above it, and a note that stays
+visible: "Facts-only. No investment advice."
+
+------------------------------------------------------------
+7. Technical direction (as taught in the 29 Nov Build Hours)
+------------------------------------------------------------
+- Each RAG stage is a separate, separately runnable phase:
+  Loading -> Chunking -> Embedding -> Retrieval -> Generation.
+- Embedding model: sentence-transformers/all-MiniLM-L6-v2
+- Vector database: ChromaDB
+- LLM: Groq API (model kept in config so it can be changed)
+- Chunking strategy: chosen and justified in the PRD.
+- Hosting: Streamlit Community Cloud (keeps the real vector search online).
+
+------------------------------------------------------------
+8. Deliverables for NextLeap
+------------------------------------------------------------
+1. GitHub repository link.
+2. Working prototype link (or a demo video of 3 minutes or less).
+3. Source list (CSV/MD) of the 15–25 URLs used.
+4. README: setup steps, scope (AMC + schemes), known limits.
+5. Sample Q&A file: 5–10 questions with the assistant's answers and links.
+6. The disclaimer text used in the UI.
+7. LinkedIn post by 6 Dec, 11:59 PM.
+
+------------------------------------------------------------
+9. Skills this demonstrates
+------------------------------------------------------------
+W1 Thinking like a model — find the exact fact asked; decide answer vs refuse.
+W2 LLMs & prompting — instruction style, short answers, safe refusals, citations.
+W3 RAG — small-corpus retrieval with accurate citations from official pages.
