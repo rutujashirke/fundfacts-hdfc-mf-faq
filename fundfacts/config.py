@@ -41,7 +41,7 @@ TIER_BONUS = {"T1": 0.05, "T2": 0.03, "T3": 0.0}
 # --- Generation (Phase 6) ---
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = os.getenv("GROQ_MODEL", "qwen/qwen3.8-27b")
-GROQ_FALLBACK_MODELS = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
+GROQ_FALLBACK_MODELS = ["openai/gpt-oss-20b", "openai/gpt-oss-120b"]
 MAX_SENTENCES = 3
 
 DISCLAIMER = "Facts-only. No investment advice."
