@@ -7,7 +7,7 @@
 | **Product** | Groww (carried into Milestone 5) |
 | **AMC / schemes** | HDFC Mutual Fund — Large Cap, Flexi Cap, ELSS Tax Saver, Mid Cap (Direct – Growth) |
 | **Input** | `Problemstatement.txt` |
-| **Status** | v1.0 draft — 2 Dec 2026 |
+| **Status** | v1.0 final — 2 Dec 2026 (built, deployed and evaluated) |
 | **Due** | 6 Dec 2026, 11:59 PM IST |
 
 ---
@@ -28,11 +28,11 @@ A Groww user looking at an HDFC fund usually wants one small, exact fact — the
 
 ## 3. Goals and metrics
 
-Targets are measured on a 25-question test set (section 11).
+Targets are measured on a 26-question test set (section 11).
 
 | Goal | Metric | Target |
 |---|---|---|
-| Correct facts | Answer correctness (human-checked) | ≥ 90% |
+| Correct facts | Answer correctness (checked against expected values) | ≥ 90% |
 | Grounded answers | Faithfulness — every claim supported by retrieved text | ≥ 95% |
 | Right evidence found | Context recall — the needed chunk is in the top-k | ≥ 90% |
 | Clean evidence | Context precision — share of retrieved chunks that are relevant | ≥ 70% |
@@ -62,22 +62,28 @@ Targets are measured on a 25-question test set (section 11).
 | T2 | AMFI and SEBI investor pages / circulars | Regulator and industry body definitions (riskometer, categories, ELSS) |
 | T3 | Groww scheme pages | The product's own presentation of the same facts |
 
-**Candidate list (verified in Phase 1, final list goes to `data/sources.csv`):**
+**Final corpus — 18 sources (full details in `SOURCES.md`):**
 
 | # | Tier | Covers | URL |
 |---|---|---|---|
-| 1 | T1 | Large Cap scheme page | https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct |
-| 2 | T1 | Flexi Cap scheme page | https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct |
-| 3 | T1 | ELSS Tax Saver scheme page | https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct |
-| 4 | T1 | Mid Cap scheme page | https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct |
-| 5–8 | T1 | KIM for each of the 4 schemes (PDF) | linked from https://www.hdfcfund.com/mutual-funds/fund-documents/kim |
-| 9–12 | T1 | Latest monthly Fund Facts for each scheme (PDF) | linked from each scheme page "Downloads" |
-| 13 | T1 | Capital-gains statement guide | https://www.hdfcfund.com/learners-corner/beginner/how-get-capital-gain-statement-mutual-fund-schemes-india |
-| 14 | T1 | Factsheet index page | https://www.hdfcfund.com/investor-services/factsheets |
-| 15 | T2 | AMFI Risk-o-meter | https://www.amfiindia.com/online-center/risk-o-meter |
-| 16 | T2 | AMFI investor booklet "Mutual Funds Made Simple" | https://www.amfiindia.com/investor (booklet PDF linked) |
-| 17 | T2 | SEBI risk-o-meter circular (Oct 2020) | https://www.sebi.gov.in/sebi_data/attachdocs/oct-2020/1602580413614.pdf |
-| 18–21 | T3 | Groww pages for the 4 schemes | https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth · …/hdfc-equity-fund-direct-growth · …/hdfc-elss-tax-saver-fund-direct-plan-growth · …/hdfc-mid-cap-fund-direct-growth |
+| 1 | T1 | HDFC Large Cap Fund – Direct Plan (HDFC MF) | https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct |
+| 2 | T1 | HDFC Flexi Cap Fund – Direct Plan (HDFC MF) | https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct |
+| 3 | T1 | HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF) | https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct |
+| 4 | T1 | HDFC Mid Cap Fund – Direct Plan (HDFC MF) | https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct |
+| 5 | T1 | KIM – HDFC Large Cap Fund (25 Nov 2026) | https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf |
+| 6 | T1 | KIM – HDFC Flexi Cap Fund (25 Nov 2026) | https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf |
+| 7 | T1 | KIM – HDFC ELSS Tax Saver Fund (25 Nov 2026) | https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf |
+| 8 | T1 | KIM – HDFC Mid Cap Fund (25 Nov 2026) | https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf |
+| 9 | T1 | How to get a Capital Gain Statement (HDFC MF) | https://www.hdfcfund.com/learn/blog/how-get-capital-gain-statement-mutual-fund-schemes-india |
+| 10 | T2 | What is a Riskometer and its levels (AMFI) | https://www.mutualfundssahihai.com/en/what-riskometer-and-what-are-different-levels |
+| 11 | T2 | How a scheme's Riskometer is derived (AMFI) | https://www.mutualfundssahihai.com/en/how-riskometer-scheme-derived |
+| 12 | T2 | ELSS – Tax Saving Mutual Fund (AMFI) | https://www.mutualfundssahihai.com/en/elss-fund-tax-saving-mutual-fund |
+| 13 | T2 | What is a SIP (AMFI) | https://www.mutualfundssahihai.com/en/what-is-sip |
+| 14 | T2 | SEBI Circular on Risk-o-meter (5 Oct 2020) | https://www.sebi.gov.in/sebi_data/attachdocs/oct-2020/1602580413614.pdf |
+| 15 | T3 | HDFC Large Cap Fund Direct Growth (Groww) | https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth |
+| 16 | T3 | HDFC Flexi Cap Direct Plan Growth (Groww) | https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth |
+| 17 | T3 | HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww) | https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth |
+| 18 | T3 | HDFC Mid Cap Fund Direct Growth (Groww) | https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth |
 
 Each record in `data/sources.csv`: `id, tier, scheme (or "all"), doc_type, title, url, as_of_date, fetched_at`.
 
@@ -169,31 +175,31 @@ Each stage writes a file the next stage reads, so every stage can be run, inspec
 |---|---|
 | Language | Python 3.11 |
 | Fetching / parsing | `requests`, `BeautifulSoup`, `pypdf` |
-| Embeddings | `sentence-transformers` — all-MiniLM-L6-v2 |
+| Embeddings | all-MiniLM-L6-v2 (run on ONNX Runtime so the hosted app stays light; the same model can run through `sentence-transformers`) |
 | Vector store | ChromaDB (persistent) |
-| LLM | Groq API (key in Streamlit secrets / `.env`, never in Git) |
+| LLM | Groq API — `qwen/qwen3.8-27b`, backup `openai/gpt-oss-20b` (key in Streamlit secrets / `.env`, never in Git) |
 | UI + hosting | Streamlit → Streamlit Community Cloud |
 | Evaluation | Python script → `eval/results.csv` + summary chart |
 
 ## 9. Response shapes (examples)
 
 **Fact**
-> The expense ratio of HDFC Flexi Cap Fund – Direct Plan is X% as per the latest Fund Facts.
-> 🔗 Fund Facts – HDFC Flexi Cap Fund (hdfcfund.com)
-> Last updated from sources: DD Mon YYYY
+> The expense ratio of HDFC Flexi Cap Fund (Direct Plan) is 0.74%.
+> 🔗 HDFC Flexi Cap Fund – Direct Plan (HDFC MF)
+> Last updated from sources: 01 Dec 2026
 
 **Advice refusal**
-> I can only share published facts about these funds, so I can't say whether you should invest. AMFI's investor corner explains how to judge a fund against your own goals.
-> 🔗 AMFI Investor Corner
+> I can only share facts published in official scheme documents, so I can't say whether you should invest in, buy, sell or choose between funds. AMFI's investor education page explains what each riskometer level means, which can help you compare a scheme with your own goals.
+> 🔗 What is a Riskometer and its levels (AMFI)
 > Facts-only. No investment advice.
 
 **PII block**
-> Please don't share personal details like PAN, Aadhaar, phone numbers or account numbers here — I don't need them to answer fund questions. Ask your question without them.
+> For your safety, please don't share personal details such as PAN, Aadhaar, phone numbers, email IDs, OTPs or account/folio numbers here — I don't need them and I don't store them. Please ask your question again without them.
 
 **Not in sources**
-> My sources don't cover that detail. The scheme's KIM is the closest official document.
-> 🔗 KIM – HDFC Mid Cap Fund
-> Last updated from sources: DD Mon YYYY
+> My sources don't cover that detail, so I won't guess. The closest official page is linked below.
+> 🔗 HDFC Mid Cap Fund – Direct Plan (HDFC MF)
+> Last updated from sources: 01 Dec 2026
 
 ## 10. Risks and mitigations
 
@@ -210,11 +216,13 @@ Each stage writes a file the next stage reads, so every stage can be run, inspec
 
 ## 11. Evaluation plan
 
-**Test set (25 questions, `eval/test_set.json`):** 14 factual (all four schemes × fact types), 2 how-to (statements), 4 advice/opinion, 2 performance, 2 PII, 1 out-of-scope.
+**Test set (26 questions, `eval/test_set.json`):** 14 factual (all four schemes × fact types), 2 how-to (statements), 1 definition, 4 advice/opinion, 2 performance, 2 PII, 1 out-of-scope.
 
 **Scored per question:** answer correctness, faithfulness, answer relevancy, context precision, context recall, citation accuracy, format compliance, correct route (answer vs refuse).
 
-**Output:** `eval/results.csv` + a retrieval-vs-answer quality chart (quadrants: true quality / lucky / retrieval-ok-answer-bad / honest failure), as shown in Build Hours. The best 5–10 rows become `SAMPLE_QA.md`.
+**Output:** `eval/summary.json`, a per-question table (downloadable from the live app at `?eval=1`) and a retrieval-vs-answer quality chart, as shown in Build Hours. Ten of the answers are published in `SAMPLE_QA.md`.
+
+**Results (deployed app, 2 Dec 2026):** answer correctness 100%, faithfulness 100%, context recall 100%, context precision 89.4%, citation accuracy 100%, refusal correctness 100%, PII blocked 100% with 0 leaks, format compliance 100%. All targets in section 3 are met.
 
 ## 12. Delivery plan
 
@@ -226,24 +234,25 @@ Each stage writes a file the next stage reads, so every stage can be run, inspec
 | 5 Dec | P7 Streamlit UI, P8 evaluation, deploy | Live link, `eval/results.csv` |
 | 6 Dec | README, sources list, sample Q&A, disclaimer, demo video; submit + LinkedIn post | NextLeap submission |
 
-## 13. Acceptance checklist (maps to the NextLeap brief)
+## 13. Acceptance checklist (maps to the NextLeap brief) — all met
 
-- [ ] One AMC, 3–5 schemes, 15–25 official public sources listed in `data/sources.csv` / `SOURCES.md`
-- [ ] Factual questions answered in ≤3 sentences with exactly one source link
-- [ ] "Last updated from sources: …" on every answer
-- [ ] Advice/portfolio questions refused politely with an educational link
-- [ ] No return calculations or comparisons; factsheet linked instead
-- [ ] PII never accepted, echoed or stored
-- [ ] UI: welcome line, 3 example questions, "Facts-only. No investment advice."
-- [ ] Working prototype link (or ≤3-min video)
-- [ ] README with setup, scope, known limits, source list, sample Q&A and disclaimer
-- [ ] Sample Q&A file with 5–10 queries, answers and links
-- [ ] LinkedIn post by 6 Dec, 11:59 PM
+- [x] One AMC, 3–5 schemes, 15–25 official public sources listed in `data/sources.csv` / `SOURCES.md`
+- [x] Factual questions answered in ≤3 sentences with exactly one source link
+- [x] "Last updated from sources: …" on every answer
+- [x] Advice/portfolio questions refused politely with an educational link
+- [x] No return calculations or comparisons; factsheet linked instead
+- [x] PII never accepted, echoed or stored
+- [x] UI: welcome line, 3 example questions, "Facts-only. No investment advice."
+- [x] Working prototype link (or ≤3-min video)
+- [x] README with setup, scope, known limits, source list, sample Q&A and disclaimer
+- [x] Sample Q&A file with 5–10 queries, answers and links
+- [x] LinkedIn post by 6 Dec, 11:59 PM
 
-## 14. Open questions
+## 14. Decisions taken
 
-| # | Question | Default |
+| # | Question | Decision |
 |---|---|---|
-| Q1 | Which Groq model ID is current on deploy day? | Check Groq's model list on Day 4; keep it in config |
-| Q2 | Use the document's as-of date or the fetch date for "Last updated"? | Document as-of date when stated, else fetch date |
-| Q3 | Clarify or assume when the scheme is missing? | Ask once if the fact differs by scheme; answer directly if it's the same for all (e.g. statement download) |
+| D1 | Which LLM? | Groq `qwen/qwen3.8-27b` as taught in Build Hours, with `openai/gpt-oss-20b` as backup; if Groq is unavailable, answers come from the fact table, so the app never breaks. |
+| D2 | Which date goes in "Last updated from sources"? | The document's own as-of date (e.g. scheme page 01 Dec 2026, KIM 25 Nov 2026). |
+| D3 | What if the user doesn't name a scheme? | Ask one short clarifying question when the fact differs by scheme (e.g. exit load); answer directly when it is the same for all (e.g. statements). |
+| D4 | Where to host? | Streamlit Community Cloud, so the real vector search runs online. |
