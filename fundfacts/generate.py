@@ -126,6 +126,9 @@ def validate(answer: str, question: str, evidence: list[Evidence], fact: dict | 
         have = {_norm_num(n) for n in _NUM.findall(answer)}
         if needed and needed[0] not in have:
             problems.append("does not state the key fact value")
+        elif needed and "%" in fact["value"] and not re.search(
+                rf"{re.escape(_NUM.findall(fact['value'])[0])}\s?%", answer):
+            problems.append(f"write the value with its unit, exactly as {fact['value']}")
         scheme_word = config.SCHEMES.get(fact["scheme"], "").replace("HDFC ", "").split()[0].lower()
         if scheme_word and scheme_word not in answer.lower():
             problems.append("does not name the scheme")
@@ -266,6 +269,8 @@ def generate(question: str, evidence: list[Evidence], fact: dict | None) -> tupl
             break
         debug["llm_model"] = model
         ans = strip_thinking(raw)
+        if ans and ans[-1] not in ".!?)\"'":
+            ans += "."
         if ans.strip().upper().startswith("NOT_FOUND"):
             debug["attempts"].append({"answer": "NOT_FOUND", "problems": []})
             if fact is None:
