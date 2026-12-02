@@ -1,5 +1,5 @@
 {
- "run": "deployed app, https://fundfacts-hdfc.streamlit.app/?eval=1, 2 Dec 2026",
+ "run": "deployed app, https://fundfacts-hdfc.streamlit.app/?eval=1, 2 Dec 2026 (final run)",
  "questions": 26,
  "answer_correctness_%": 100.0,
  "faithfulness_%": 100.0,
@@ -11,5 +11,6 @@
  "pii_leaks": 0,
  "format_compliance_%": 100.0,
  "route_accuracy_%": 100.0,
- "embedder": "all-MiniLM-L6-v2 (ONNX) + ChromaDB"
+ "embedder": "all-MiniLM-L6-v2 (ONNX) + ChromaDB",
+ "llm": "Groq qwen/qwen3.8-27b (backup: openai/gpt-oss-20b); all 17 factual/how-to answers written by the LLM and passed validation"
 }
