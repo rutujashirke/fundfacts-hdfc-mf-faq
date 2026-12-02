@@ -41,6 +41,30 @@ def test_clarifies_when_scheme_missing():
 
 def test_validator_catches_made_up_numbers_and_advice():
     ev = [Evidence("TER: 0.74", "u", "t", "T1", "2026-12-01", "flexi_cap", "expense_ratio", 1.0, "fact")]
-    assert validate("The expense ratio is 0.74%.", "expense ratio?", ev) == []
-    assert any("numbers" in p for p in validate("The expense ratio is 0.65%.", "expense ratio?", ev))
+    assert validate("The expense ratio of HDFC Flexi Cap Fund (Direct Plan) is 0.74%.", "expense ratio?", ev) == []
+    assert any("numbers" in p for p in validate("The expense ratio of HDFC Flexi Cap Fund (Direct Plan) is 0.65%.", "expense ratio?", ev))
     assert any("advice" in p for p in validate("It is 0.74%, so you should buy it.", "q", ev))
+
+
+def test_label_style_llm_answer_falls_back_to_template(monkeypatch):
+    from fundfacts import generate
+    monkeypatch.setattr(generate, "call_groq", lambda messages, timeout=25: ("TER: 0.98", "fake-model"))
+    a = ask("TER of HDFC large cap direct plan?")
+    assert a.kind == "answer" and "0.98%" in a.text and a.text.startswith("The expense ratio")
+    assert a.debug["fallback"] == "fact_template"
+
+
+def test_good_llm_answer_is_kept(monkeypatch):
+    from fundfacts import generate
+    good = "The expense ratio of HDFC Large Cap Fund (Direct Plan) is 0.98%."
+    monkeypatch.setattr(generate, "call_groq", lambda messages, timeout=25: (good, "fake-model"))
+    a = ask("TER of HDFC large cap direct plan?")
+    assert a.text == good and a.debug["llm_model"] == "fake-model"
+
+
+def test_llm_with_wrong_number_is_rejected(monkeypatch):
+    from fundfacts import generate
+    bad = "The expense ratio of HDFC Large Cap Fund (Direct Plan) is 0.65%."
+    monkeypatch.setattr(generate, "call_groq", lambda messages, timeout=25: (bad, "fake-model"))
+    a = ask("TER of HDFC large cap direct plan?")
+    assert "0.65" not in a.text and "0.98%" in a.text
