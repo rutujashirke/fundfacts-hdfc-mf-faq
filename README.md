@@ -73,7 +73,7 @@ See **[SAMPLE_QA.md](SAMPLE_QA.md)** — 10 real questions with the assistant's 
 python eval/run_eval.py     # writes eval/results.csv, eval/summary.json, eval/quality_quadrant.png
 ```
 
-**Results on the deployed app (2 Dec 2026, all-MiniLM-L6-v2 + ChromaDB):**
+**Results on the deployed app (2 Dec 2026 — all-MiniLM-L6-v2 + ChromaDB + Groq qwen3.8-27b; every factual answer written by the LLM and validated):**
 
 | Metric | Score |
 |---|---|
