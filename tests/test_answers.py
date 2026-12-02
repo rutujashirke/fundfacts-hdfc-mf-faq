@@ -68,3 +68,11 @@ def test_llm_with_wrong_number_is_rejected(monkeypatch):
     monkeypatch.setattr(generate, "call_groq", lambda messages, timeout=25: (bad, "fake-model"))
     a = ask("TER of HDFC large cap direct plan?")
     assert "0.65" not in a.text and "0.98%" in a.text
+
+
+def test_percentage_without_unit_is_rejected(monkeypatch):
+    from fundfacts import generate
+    bad = "The TER of HDFC Large Cap Fund (Direct Plan) is 0.98."
+    monkeypatch.setattr(generate, "call_groq", lambda messages, timeout=25: (bad, "fake-model"))
+    a = ask("TER of HDFC large cap direct plan?")
+    assert "0.98%" in a.text
