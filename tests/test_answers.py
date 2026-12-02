@@ -76,3 +76,9 @@ def test_percentage_without_unit_is_rejected(monkeypatch):
     monkeypatch.setattr(generate, "call_groq", lambda messages, timeout=25: (bad, "fake-model"))
     a = ask("TER of HDFC large cap direct plan?")
     assert "0.98%" in a.text
+
+
+def test_unfinished_last_sentence_is_dropped():
+    from fundfacts.generate import tidy_ending
+    assert tidy_ending("Use CAMS or KFintech with your PAN. You can") == "Use CAMS or KFintech with your PAN."
+    assert tidy_ending("The exit load is Nil") == "The exit load is Nil."
