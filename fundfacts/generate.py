@@ -77,7 +77,11 @@ def call_groq(messages: list[dict], timeout: int = 25) -> tuple[str | None, str 
                 LAST_ERRORS.append(f"{model}: {type(exc).__name__}")
                 break
             if resp.status_code == 200:
-                text = resp.json()["choices"][0]["message"]["content"] or ""
+                choice = resp.json()["choices"][0]
+                text = choice["message"]["content"] or ""
+                if choice.get("finish_reason") == "length":
+                    LAST_ERRORS.append(f"{model}: answer cut off")
+                    break
                 if strip_thinking(text):
                     return text, model
                 LAST_ERRORS.append(f"{model}: empty answer")
@@ -107,6 +111,17 @@ def split_sentences(text: str) -> list[str]:
 def strip_thinking(text: str) -> str:
     text = re.sub(r"<think>.*?(</think>|$)", "", text, flags=re.S | re.I)
     return text.strip().strip('"').strip()
+
+
+def tidy_ending(text: str) -> str:
+    """Drop a dangling unfinished last sentence; make sure the answer ends with punctuation."""
+    text = text.strip()
+    if not text or text[-1] in ".!?)\"'":
+        return text
+    sents = split_sentences(text)
+    if len(sents) > 1 and len(sents[-1].split()) < 8:
+        return " ".join(sents[:-1])
+    return text + "."
 
 
 def _norm_num(n: str) -> str:
@@ -268,9 +283,7 @@ def generate(question: str, evidence: list[Evidence], fact: dict | None) -> tupl
             debug["llm_errors"] = list(LAST_ERRORS)
             break
         debug["llm_model"] = model
-        ans = strip_thinking(raw)
-        if ans and ans[-1] not in ".!?)\"'":
-            ans += "."
+        ans = tidy_ending(strip_thinking(raw))
         if ans.strip().upper().startswith("NOT_FOUND"):
             debug["attempts"].append({"answer": "NOT_FOUND", "problems": []})
             if fact is None:
