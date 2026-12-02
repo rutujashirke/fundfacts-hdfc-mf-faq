@@ -43,12 +43,19 @@ def evaluate() -> tuple[list[dict], dict]:
     url_of = {s.id: s.url for s in load_sources()}
     doc_text = _docs_by_url()
     rows = []
+    import time
+
+    from fundfacts.generate import groq_key
+
+    pause = 2.5 if groq_key() else 0  # stay inside Groq's free-tier rate limit
     for t in tests:
+        time.sleep(pause)
         a = ask(t["q"])
         exp_urls = {url_of[s] for s in t["sources"]}
         row = {"id": t["id"], "question": t["q"], "expected_kind": t["kind"], "kind": a.kind,
                "answer": a.text, "citation": (a.citation or {}).get("url", ""), "last_updated": a.last_updated or "",
-               "llm_model": a.debug.get("llm_model") or "", "fallback": a.debug.get("fallback") or ""}
+               "llm_model": a.debug.get("llm_model") or "", "fallback": a.debug.get("fallback") or "",
+               "llm_errors": "; ".join(a.debug.get("llm_errors", []))}
         row["route_ok"] = int(a.kind == t["kind"])
         if t["kind"] == "answer":
             ev = retrieve(t["q"], route(t["q"]))[:5]
