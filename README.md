@@ -5,7 +5,8 @@ Built by **Rutuja Shirke**
 
 FundFacts answers short factual questions about four HDFC Mutual Fund schemes — expense ratio, exit load, minimum SIP, lock-in, riskometer, benchmark, fund manager and how to get statements — using **only official public documents**. Every answer is at most 3 sentences, shows **one source link**, and ends with **"Last updated from sources"**. It never gives investment advice.
 
-- **Live app:** _added on deployment_
+- **Live app:** https://fundfacts-hdfc.streamlit.app
+- **Code:** https://github.com/rutujashirke/fundfacts-hdfc-mf-faq
 - **Product:** Groww · **AMC:** HDFC Mutual Fund
 - **Schemes:** HDFC Large Cap Fund, HDFC Flexi Cap Fund, HDFC ELSS Tax Saver Fund, HDFC Mid Cap Fund (Direct – Growth)
 
@@ -72,7 +73,20 @@ See **[SAMPLE_QA.md](SAMPLE_QA.md)** — 10 real questions with the assistant's 
 python eval/run_eval.py     # writes eval/results.csv, eval/summary.json, eval/quality_quadrant.png
 ```
 
-Results are in [`eval/summary.json`](eval/summary.json); the deployed app can also run the full test set live at `?eval=1`.
+**Results on the deployed app (2 Dec 2026, all-MiniLM-L6-v2 + ChromaDB):**
+
+| Metric | Score |
+|---|---|
+| Answer correctness (17 factual / how-to questions) | 100% |
+| Faithfulness (every number in the answer is in the cited source) | 100% |
+| Context recall (right source in top-5) | 100% |
+| Context precision (share of top-5 from the right sources) | 89.4% |
+| Citation accuracy | 100% |
+| Refusal correctness (advice, returns, out-of-scope) | 100% |
+| PII blocked / PII leaks | 100% / 0 |
+| Format compliance (≤3 sentences, source, last-updated line) | 100% |
+
+Full numbers: [`eval/summary.json`](eval/summary.json). Anyone can re-run the whole test set on the live app at **https://fundfacts-hdfc.streamlit.app/?eval=1** (download `results.csv` from that page).
 
 ---
 
