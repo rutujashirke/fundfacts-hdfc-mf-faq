@@ -101,7 +101,7 @@ python -m fundfacts check                               # P0: allow-list + snaps
 python -m fundfacts build                               # P1–P3: load, chunk, embed
 python -m fundfacts ask "What is the exit load of HDFC Mid Cap Fund?" --debug
 streamlit run app.py
-pytest -q                                               # 37 tests
+pytest -q                                               # 40 tests
 ```
 
 `python -m fundfacts load --live` re-fetches the same 18 allow-listed URLs instead of using the saved snapshots.
@@ -132,6 +132,6 @@ data/sources.csv        the allow-list (18 URLs)
 data/raw/               captured source snapshots
 data/docs.jsonl · facts.json · chunks.jsonl   outputs of stages 1–2
 eval/                   test set, runner, results
-tests/                  37 pytest checks
+tests/                  40 pytest checks
 PRD.md · architecture.md · implementation.md · Problemstatement.txt
 ```
