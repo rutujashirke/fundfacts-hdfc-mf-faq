@@ -1,0 +1,15 @@
+{
+ "run": "deployed app, https://fundfacts-hdfc.streamlit.app/?eval=1, 2 Dec 2026",
+ "questions": 26,
+ "answer_correctness_%": 100.0,
+ "faithfulness_%": 100.0,
+ "context_recall_%": 100.0,
+ "context_precision_%": 89.4,
+ "citation_accuracy_%": 100.0,
+ "refusal_correctness_%": 100.0,
+ "pii_blocked_%": 100.0,
+ "pii_leaks": 0,
+ "format_compliance_%": 100.0,
+ "route_accuracy_%": 100.0,
+ "embedder": "all-MiniLM-L6-v2 (ONNX) + ChromaDB"
+}
