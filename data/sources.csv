@@ -1,0 +1,19 @@
+id,tier,scheme,doc_type,title,url,as_of_date,snapshot
+hdfc_large_cap_page,T1,large_cap,scheme_page,HDFC Large Cap Fund – Direct Plan (HDFC MF),https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct,2026-12-01,hdfc_large_cap_page.txt
+hdfc_flexi_cap_page,T1,flexi_cap,scheme_page,HDFC Flexi Cap Fund – Direct Plan (HDFC MF),https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct,2026-12-01,hdfc_flexi_cap_page.txt
+hdfc_elss_page,T1,elss,scheme_page,HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF),https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct,2026-12-01,hdfc_elss_page.txt
+hdfc_mid_cap_page,T1,mid_cap,scheme_page,HDFC Mid Cap Fund – Direct Plan (HDFC MF),https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct,2026-12-01,hdfc_mid_cap_page.txt
+kim_large_cap,T1,large_cap,kim,KIM – HDFC Large Cap Fund (25 Nov 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf,2026-11-25,kim_large_cap.txt
+kim_flexi_cap,T1,flexi_cap,kim,KIM – HDFC Flexi Cap Fund (25 Nov 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf,2026-11-25,kim_flexi_cap.txt
+kim_elss,T1,elss,kim,KIM – HDFC ELSS Tax Saver Fund (25 Nov 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf,2026-11-25,kim_elss.txt
+kim_mid_cap,T1,mid_cap,kim,KIM – HDFC Mid Cap Fund (25 Nov 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf,2026-11-25,kim_mid_cap.txt
+hdfc_capital_gain_guide,T1,all,investor_guide,How to get a Capital Gain Statement (HDFC MF),https://www.hdfcfund.com/learn/blog/how-get-capital-gain-statement-mutual-fund-schemes-india,2026-07-03,hdfc_capital_gain_statement_guide.txt
+amfi_riskometer_levels,T2,all,regulator_education,What is a Riskometer and its levels (AMFI),https://www.mutualfundssahihai.com/en/what-riskometer-and-what-are-different-levels,2026-12-02,amfi_riskometer_levels.txt
+amfi_riskometer_derivation,T2,all,regulator_education,How a scheme's Riskometer is derived (AMFI),https://www.mutualfundssahihai.com/en/how-riskometer-scheme-derived,2026-12-02,amfi_riskometer_derivation.txt
+amfi_elss,T2,elss,regulator_education,ELSS – Tax Saving Mutual Fund (AMFI),https://www.mutualfundssahihai.com/en/elss-fund-tax-saving-mutual-fund,2026-12-02,amfi_elss.txt
+amfi_sip,T2,all,regulator_education,What is a SIP (AMFI),https://www.mutualfundssahihai.com/en/what-is-sip,2026-12-02,amfi_sip.txt
+sebi_riskometer_circular,T2,all,regulation,SEBI Circular on Risk-o-meter (5 Oct 2020),https://www.sebi.gov.in/sebi_data/attachdocs/oct-2020/1602580413614.pdf,2020-10-05,sebi_riskometer_circular.txt
+groww_large_cap,T3,large_cap,platform_page,HDFC Large Cap Fund Direct Growth (Groww),https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth,2026-12-01,groww_large_cap.txt
+groww_flexi_cap,T3,flexi_cap,platform_page,HDFC Flexi Cap Direct Plan Growth (Groww),https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth,2026-12-01,groww_flexi_cap.txt
+groww_elss,T3,elss,platform_page,HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww),https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth,2026-12-01,groww_elss.txt
+groww_mid_cap,T3,mid_cap,platform_page,HDFC Mid Cap Fund Direct Growth (Groww),https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth,2026-12-01,groww_mid_cap.txt

@@ -1,0 +1,712 @@
+[
+ {
+  "scheme": "large_cap",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "min_sip",
+  "value": "₹100",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "expense_ratio",
+  "value": "0.98%",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "lock_in",
+  "value": "No lock-in period",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "benchmark",
+  "value": "NIFTY 100 (Total Return Index)",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "exit_load",
+  "value": "In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "fund_manager",
+  "value": "Rahul Baijal, Dhruv Muchhal (overseas investments)",
+  "source_id": "hdfc_large_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+  "title": "HDFC Large Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "min_sip",
+  "value": "₹100",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "expense_ratio",
+  "value": "0.74%",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "lock_in",
+  "value": "No lock-in period",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "benchmark",
+  "value": "NIFTY 500 Total Returns Index",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "exit_load",
+  "value": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "fund_manager",
+  "value": "Amit B Ganatra, Dhruv Muchhal (overseas investments)",
+  "source_id": "hdfc_flexi_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "title": "HDFC Flexi Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "min_sip",
+  "value": "₹500",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "expense_ratio",
+  "value": "1.18%",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "lock_in",
+  "value": "3 years",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "benchmark",
+  "value": "NIFTY 500 Total Returns Index",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "exit_load",
+  "value": "NIL",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "fund_manager",
+  "value": "Amar Kalkundrikar, Dhruv Muchhal (overseas investments)",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "min_lumpsum",
+  "value": "₹500",
+  "source_id": "hdfc_elss_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct",
+  "title": "HDFC ELSS Tax Saver Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "min_sip",
+  "value": "₹100",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "expense_ratio",
+  "value": "0.73%",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "lock_in",
+  "value": "No lock-in period",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "benchmark",
+  "value": "NIFTY Midcap 150 Index (Total Returns Index)",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "exit_load",
+  "value": "In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "fund_manager",
+  "value": "Chirag Setalvad, Dhruv Muchhal (overseas investments)",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "min_lumpsum",
+  "value": "₹100",
+  "source_id": "hdfc_mid_cap_page",
+  "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+  "title": "HDFC Mid Cap Fund – Direct Plan (HDFC MF)",
+  "tier": "T1",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "min_lumpsum",
+  "value": "Rs. 100 and any amount thereafter",
+  "source_id": "kim_large_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Large Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "lock_in",
+  "value": "No lock-in period.",
+  "source_id": "kim_large_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Large Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "exit_load",
+  "value": "an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment. No exit load on bonus units or IDCW re-investment units.",
+  "source_id": "kim_large_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Large Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "expense_ratio_audited_fy26",
+  "value": "0.98% p.a. (Direct Plan, audited, year ended 31 March 2026)",
+  "source_id": "kim_large_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Large Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "min_lumpsum",
+  "value": "Rs. 100 and any amount thereafter",
+  "source_id": "kim_flexi_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf",
+  "title": "KIM – HDFC Flexi Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "lock_in",
+  "value": "No lock-in period.",
+  "source_id": "kim_flexi_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf",
+  "title": "KIM – HDFC Flexi Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "exit_load",
+  "value": "an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No Exit Load is payable after 1 year from the date of allotment.",
+  "source_id": "kim_flexi_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf",
+  "title": "KIM – HDFC Flexi Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "expense_ratio_audited_fy26",
+  "value": "0.70% p.a. (Direct Plan, audited, year ended 31 March 2026)",
+  "source_id": "kim_flexi_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf",
+  "title": "KIM – HDFC Flexi Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "min_lumpsum",
+  "value": "Rs. 500 and in multiples of Rs. 500",
+  "source_id": "kim_elss",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC ELSS Tax Saver Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "lock_in",
+  "value": "Units cannot be assigned, transferred, pledged, redeemed or switched out until completion of three years from the date of allotment of the respective units.",
+  "source_id": "kim_elss",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC ELSS Tax Saver Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "exit_load",
+  "value": "Nil.",
+  "source_id": "kim_elss",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC ELSS Tax Saver Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "expense_ratio_audited_fy26",
+  "value": "1.08% p.a. (Direct Plan, audited, year ended 31 March 2026)",
+  "source_id": "kim_elss",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC ELSS Tax Saver Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "min_lumpsum",
+  "value": "Rs. 100 and any amount thereafter",
+  "source_id": "kim_mid_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Mid Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "lock_in",
+  "value": "No lock-in period.",
+  "source_id": "kim_mid_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Mid Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "exit_load",
+  "value": "an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No exit load after 1 year. No exit load on bonus units or IDCW re-investment units.",
+  "source_id": "kim_mid_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Mid Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "expense_ratio_audited_fy26",
+  "value": "0.74% p.a. (Direct Plan, audited, year ended 31 March 2026)",
+  "source_id": "kim_mid_cap",
+  "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf",
+  "title": "KIM – HDFC Mid Cap Fund (25 Nov 2026)",
+  "tier": "T1",
+  "as_of_date": "2026-11-25"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "groww_large_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "expense_ratio",
+  "value": "0.98%",
+  "source_id": "groww_large_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "min_sip",
+  "value": "₹100",
+  "source_id": "groww_large_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "min_lumpsum",
+  "value": "₹100",
+  "source_id": "groww_large_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "exit_load",
+  "value": "Exit load of 1% if redeemed within 1 year",
+  "source_id": "groww_large_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "large_cap",
+  "fact_type": "benchmark",
+  "value": "NIFTY 100 Total Return Index",
+  "source_id": "groww_large_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "groww_flexi_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "expense_ratio",
+  "value": "0.74%",
+  "source_id": "groww_flexi_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "min_sip",
+  "value": "₹100",
+  "source_id": "groww_flexi_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "min_lumpsum",
+  "value": "₹100",
+  "source_id": "groww_flexi_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "exit_load",
+  "value": "Exit load of 1% if redeemed within 1 year",
+  "source_id": "groww_flexi_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "flexi_cap",
+  "fact_type": "benchmark",
+  "value": "NIFTY 500 Total Return Index",
+  "source_id": "groww_flexi_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "expense_ratio",
+  "value": "1.18%",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "min_sip",
+  "value": "₹500",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "min_lumpsum",
+  "value": "₹500",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "exit_load",
+  "value": "Nil",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "benchmark",
+  "value": "NIFTY 500 Total Return Index",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "elss",
+  "fact_type": "lock_in",
+  "value": "3 years",
+  "source_id": "groww_elss",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "riskometer",
+  "value": "Very High",
+  "source_id": "groww_mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "title": "HDFC Mid Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "expense_ratio",
+  "value": "0.73%",
+  "source_id": "groww_mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "title": "HDFC Mid Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "min_sip",
+  "value": "₹100",
+  "source_id": "groww_mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "title": "HDFC Mid Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "min_lumpsum",
+  "value": "₹100",
+  "source_id": "groww_mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "title": "HDFC Mid Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "exit_load",
+  "value": "Exit load of 1% if redeemed within 1 year.",
+  "source_id": "groww_mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "title": "HDFC Mid Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ },
+ {
+  "scheme": "mid_cap",
+  "fact_type": "benchmark",
+  "value": "NIFTY Midcap 150 Total Return Index",
+  "source_id": "groww_mid_cap",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "title": "HDFC Mid Cap Fund Direct Growth (Groww)",
+  "tier": "T3",
+  "as_of_date": "2026-12-01"
+ }
+]
