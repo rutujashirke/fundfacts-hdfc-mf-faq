@@ -102,10 +102,10 @@ def evaluate() -> tuple[list[dict], dict]:
 
 def save(rows: list[dict], summary: dict, out_dir: Path = ROOT / "eval") -> None:
     with open(out_dir / "results.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()) + ["human_check"])
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         for r in rows:
-            w.writerow({**r, "human_check": ""})
+            w.writerow(r)
     (out_dir / "summary.json").write_text(json.dumps(summary, indent=1), encoding="utf-8")
     try:
         quadrant(rows, out_dir / "quality_quadrant.png")
