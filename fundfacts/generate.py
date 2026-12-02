@@ -19,7 +19,9 @@ SYSTEM_PROMPT = """You are FundFacts, a facts-only assistant for four HDFC Mutua
 
 Rules you must follow:
 1. Use ONLY the numbered CONTEXT. Do not use outside knowledge, even if you are sure.
-2. Answer in at most 3 short sentences. Start with the exact fact asked for.
+2. Answer in 1 to 3 complete, natural sentences. The first sentence must name the scheme and state the
+   exact fact asked for, for example: "The expense ratio of HDFC Large Cap Fund (Direct Plan) is 0.98%."
+   Never answer with a bare label such as "TER: 0.98" or "Lock in: 3 years".
 3. Copy numbers, percentages and names exactly as written in the context.
 4. Never give advice or opinions: no "should", "recommend", "good", "better", "buy", "sell", "hold" or "switch".
 5. Never calculate, compare or predict returns.
@@ -47,8 +49,15 @@ def groq_key() -> str | None:
         return None
 
 
-def call_groq(messages: list[dict], timeout: int = 20) -> tuple[str | None, str | None]:
-    """Returns (text, model_used). (None, None) if Groq is not configured or every model fails."""
+LAST_ERRORS: list[str] = []
+
+
+def call_groq(messages: list[dict], timeout: int = 25) -> tuple[str | None, str | None]:
+    """Returns (text, model_used). (None, None) if Groq is not configured or every model fails.
+    On a rate limit (HTTP 429) it waits briefly and retries once before trying the next model."""
+    import time
+
+    LAST_ERRORS.clear()
     key = groq_key()
     if not key:
         return None, None
@@ -56,17 +65,32 @@ def call_groq(messages: list[dict], timeout: int = 20) -> tuple[str | None, str 
 
     models = [config.GROQ_MODEL] + [m for m in config.GROQ_FALLBACK_MODELS if m != config.GROQ_MODEL]
     for model in models:
-        try:
-            resp = requests.post(
-                config.GROQ_URL,
-                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                json={"model": model, "messages": messages, "temperature": 0, "max_tokens": 300},
-                timeout=timeout,
-            )
+        for attempt in range(2):
+            try:
+                resp = requests.post(
+                    config.GROQ_URL,
+                    headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                    json={"model": model, "messages": messages, "temperature": 0, "max_tokens": 900},
+                    timeout=timeout,
+                )
+            except Exception as exc:  # network / timeout
+                LAST_ERRORS.append(f"{model}: {type(exc).__name__}")
+                break
             if resp.status_code == 200:
-                return resp.json()["choices"][0]["message"]["content"], model
-        except Exception:
-            continue
+                text = resp.json()["choices"][0]["message"]["content"] or ""
+                if strip_thinking(text):
+                    return text, model
+                LAST_ERRORS.append(f"{model}: empty answer")
+                break
+            LAST_ERRORS.append(f"{model}: HTTP {resp.status_code}")
+            if resp.status_code == 429 and attempt == 0:
+                try:
+                    wait = float(resp.headers.get("retry-after", "2"))
+                except ValueError:
+                    wait = 2.0
+                time.sleep(min(max(wait, 1.0), 6.0))
+                continue
+            break
     return None, None
 
 
@@ -81,7 +105,7 @@ def split_sentences(text: str) -> list[str]:
 
 
 def strip_thinking(text: str) -> str:
-    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S | re.I)
+    text = re.sub(r"<think>.*?(</think>|$)", "", text, flags=re.S | re.I)
     return text.strip().strip('"').strip()
 
 
@@ -90,8 +114,21 @@ def _norm_num(n: str) -> str:
     return n.rstrip("0").rstrip(".") if "." in n else n
 
 
-def validate(answer: str, question: str, evidence: list[Evidence]) -> list[str]:
+_LABEL_STYLE = re.compile(r"^[^.!?]{0,60}?(:|—)\s*\S")
+
+
+def validate(answer: str, question: str, evidence: list[Evidence], fact: dict | None = None) -> list[str]:
     problems = []
+    if len(re.findall(r"[A-Za-z]+", answer)) < 6 or _LABEL_STYLE.match(answer):
+        problems.append("not a complete sentence (looks like a copied label)")
+    if fact is not None:
+        needed = [_norm_num(n) for n in _NUM.findall(fact["value"])][:1]
+        have = {_norm_num(n) for n in _NUM.findall(answer)}
+        if needed and needed[0] not in have:
+            problems.append("does not state the key fact value")
+        scheme_word = config.SCHEMES.get(fact["scheme"], "").replace("HDFC ", "").split()[0].lower()
+        if scheme_word and scheme_word not in answer.lower():
+            problems.append("does not name the scheme")
     if len(split_sentences(answer)) > config.MAX_SENTENCES:
         problems.append(f"more than {config.MAX_SENTENCES} sentences")
     if _ADVICE_WORDS.search(answer):
@@ -225,6 +262,7 @@ def generate(question: str, evidence: list[Evidence], fact: dict | None) -> tupl
     for attempt in range(2):
         raw, model = call_groq(messages)
         if raw is None:
+            debug["llm_errors"] = list(LAST_ERRORS)
             break
         debug["llm_model"] = model
         ans = strip_thinking(raw)
@@ -233,7 +271,7 @@ def generate(question: str, evidence: list[Evidence], fact: dict | None) -> tupl
             if fact is None:
                 return "NOT_FOUND", debug
             break
-        problems = validate(ans, question, evidence)
+        problems = validate(ans, question, evidence, fact)
         debug["attempts"].append({"answer": ans, "problems": problems})
         if not problems:
             return ans, debug
